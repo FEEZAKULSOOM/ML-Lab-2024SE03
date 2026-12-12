@@ -323,3 +323,40 @@ button:hover {
     padding-top: 68px;
   }
 }
+/* Extra-small mobile screens (<= 360px) only — keeps larger mobile & desktop untouched */
+@media (max-width: 360px) {
+  .navbar {
+    padding: 10px 10px;
+    gap: 6px;
+  }
+
+  .brand {
+    font-size: 12px;
+    gap: 5px;
+  }
+
+  .logo-icon {
+    width: 18px;
+    height: 18px;
+  }
+
+  .badge-status {
+    font-size: 8px;
+    padding: 3px 6px;
+  }
+
+  .app-container {
+    padding-top: 62px;
+  }
+
+  /* Align Model Year and Fuel Type inputs evenly on small screens */
+  .row-two {
+    align-items: end;
+    gap: 10px;
+  }
+
+  .row-two label {
+    font-size: 10.5px;
+    line-height: 1.25;
+  }
+}
