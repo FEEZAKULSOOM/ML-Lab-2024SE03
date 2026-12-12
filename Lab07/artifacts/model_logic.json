@@ -1,0 +1,52 @@
+{
+  "serializer": "joblib",
+  "baseline_model": "Alto",
+  "drop_first": true,
+  "random_state": 42,
+  "test_size": 0.2,
+  "ref_year": 2020,
+  "allowed_years": [
+    2005,
+    2018
+  ],
+  "allowed_kms": [
+    1000,
+    300000
+  ],
+  "models": [
+    "Alto",
+    "Mehran VXR",
+    "Cultus VXR",
+    "City IVTEC",
+    "Civic",
+    "Corolla GLI"
+  ],
+  "feature_columns": [
+    "Age",
+    "KM_k",
+    "CNG",
+    "Model_City IVTEC",
+    "Model_Civic",
+    "Model_Corolla GLI",
+    "Model_Cultus VXR",
+    "Model_Mehran VXR"
+  ],
+  "intercept": 14.49863235586816,
+  "coefficients": {
+    "Age": -0.6786002791366731,
+    "KM_k": -0.011764573680408008,
+    "CNG": -0.10217103546155393,
+    "Model_City IVTEC": 5.21202578704515,
+    "Model_Civic": 8.93310923359825,
+    "Model_Corolla GLI": 6.830341028855874,
+    "Model_Cultus VXR": 0.2579533815895105,
+    "Model_Mehran VXR": -2.975750018245402
+  },
+  "metrics": {
+    "test_mae_lakh": 1.2432,
+    "test_rmse_lakh": 1.8309,
+    "test_r2": 0.8972,
+    "n_train": 3062,
+    "n_test": 766
+  }
+}
